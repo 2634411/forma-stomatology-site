@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://forma-stomatology.loftycity3.chatgpt.site/sitemap.xml
